@@ -1,2 +1,0 @@
-city={"Coimbatore"}
-print(city)
